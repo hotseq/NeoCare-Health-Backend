@@ -4,7 +4,8 @@ import os
 load_dotenv()
 
 # BASE DE DATOS
-DATABASE_URL = os.getenv("DATABASE_URL")
+DATABASE_URL = os.getenv("DATABASE_URL",
+                         "postgresql+psycopg2://postgres:Postgres123@localhost:5432/neocare")
 
 # JWT Y SEGURIDAD
 SECRET_KEY = os.getenv("SECRET_KEY")
